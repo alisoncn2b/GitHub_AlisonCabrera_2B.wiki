@@ -11,6 +11,10 @@
 ### Skins
 |Skin Name|Price|Splash Art| Date|
 |---------|-----|----------|-----|
+|Sandscourge|975RP|![Sandscourge](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/Skarner_SandscourgeSkin.jpg?raw=true)|09/08/2011|
+|Earthrune|520RP|![Earthrune](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/Skarner_EarthruneSkin.jpg?raw=true)|09/08/2011|
+|Battlecast Alpha|1820RP|![Battlecast](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/Skarner_BattlecastAlphaSkin.jpg?raw=true)|25/11/2014|
+|Guardian of the Sands|975RP|![Guardian](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/Skarner_GuardianoftheSandsSkin.jpg?raw=true)|26/04/2015|
 
 
 ### Most Famous Quote
