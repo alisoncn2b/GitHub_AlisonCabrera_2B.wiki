@@ -27,3 +27,4 @@ Super Galazy|1350|![SuperGalaxy](https://github.com/alisoncn2b/GitHub_AlisonCabr
 |-------|-------|--------|-----|
 |Championship|975RP|![Championsip](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana/Shyvana_ChampionshipSkin.jpg)|13/10/2014|
 
+*Page created on 14/10/2020* [Go Home](Home)
