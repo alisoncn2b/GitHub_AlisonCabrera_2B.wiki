@@ -7,6 +7,6 @@ Here I will talk about the champions of league of legends that didn't recive any
 
 |Champion | Last skin | Date     | Days since|
 |---------|-----------|----------|-----------|
-|Skarner  |           |26/04/2015|1999       |
-|Shyvana  |           |25/05/2016|1602       |
-|Kalista  |           |17/08/2016|1518       |
+|Skarner  |![Skarner](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner_GuardianoftheSandsSkin.jpg?raw=true)           |26/04/2015|1999       |
+|Shyvana  |![Shyvana](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana_SuperGalaxySkin.jpg?raw=true)           |25/05/2016|1602       |
+|Kalista  |![Kalista](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Kalista_SKTT1Skin.jpg?raw=true)           |17/08/2016|1518       |
