@@ -1,4 +1,4 @@
-# Skarner
+# Skarner ![SquareSkarner](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/SkarnerSquare.png)
 ## The Crystal Vanguard
 
 * Role(s): Diver
@@ -9,3 +9,5 @@
 
 
 ### Skins
+
+>"Skar-skar-SKARNER!"
