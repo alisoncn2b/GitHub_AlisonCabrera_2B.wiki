@@ -1,8 +1,12 @@
 # Non Loved LoL Champions
 
-Here I will talk about the champions of league of legends that didn't recive any skin over the last 1500 days meanwhile characters like Kai'sa gets a skin **every 136 days**. Here is the list:
+Here I will talk about the champions of league of legends that didn't recive any skin over the last 1500 days meanwhile champions like Kai'sa gets a skin **every 136 days** since her realise which was 951 days ago(07/03/2018).
+
+## List of champios not geting skins
+
 
 |Champion | Last skin | Date     | Days since|
 |---------|-----------|----------|-----------|
-|Skarner  | ![Skarner](GitHub_AlisonCabrera_2B/Wikisource/Skarner_GuardianoftheSandsSkin.jpg)          |2015/04/26|1999       |
-|Shyvana  |
+|Skarner  |           |26/04/2015|1999       |
+|Shyvana  |           |25/05/2016|1602       |
+|Kalista  |           |17/08/2016|1518       |
