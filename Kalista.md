@@ -23,3 +23,5 @@
 |---------|-----|----------|-----|
 Championship|975RP|![Championship](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Kalista/Kalista_ChampionshipSkin.jpg)|27/09/2015|
 |SKT T1|975RP|![SKT](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Kalista/Kalista_SKTT1Skin.jpg)|17/08/2016|
+
+*Page created on 14/10/2020* [Go Home](Home)
