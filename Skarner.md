@@ -9,6 +9,9 @@
 
 
 ### Skins
+|Skin Name|Price|Splash Art| Date|
+|---------|-----|----------|-----|
+
 
 ### Most Famous Quote
 >"Skar-skar-SKARNER!"
