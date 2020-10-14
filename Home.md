@@ -7,8 +7,8 @@ https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/wiki/Home/_history
 
 |Champion | Last skin | Date     | Days since|
 |---------|-----------|----------|-----------|
-|[Skarner](Skarner)|![Skarner](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/Skarner_GuardianoftheSandsSkin.jpg?raw=true)           |26/04/2015|1999       |
-|[Shyvana](Shyvana) |![Shyvana](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana/Shyvana_SuperGalaxySkin.jpg?raw=true)           |25/05/2016|1602       |
+|[Skarner](Skarner)|[![Skarner](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/Skarner_GuardianoftheSandsSkin.jpg?raw=true)] (Skarner)          |26/04/2015|1999       |
+|[Shyvana](Shyvana) |[![Shyvana](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana/Shyvana_SuperGalaxySkin.jpg?raw=true)] (Shyvana)           |25/05/2016|1602       |
 |[Kalista](Kalista)  |[![Kalista](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Kalista/Kalista_SKTT1Skin.jpg?raw=true)](Kalista)           |17/08/2016|1518       |
 
 *Page created on 14/10/2020*
