@@ -1,6 +1,8 @@
 # Skarner ![SquareSkarner](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/SkarnerSquare.png)
 ## The Crystal Vanguard
 
+![Skarner](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Skarner/Skarner_OriginalSkin.jpg)
+
 * Role(s): Diver
 * Secondary Attributes: Mana | Melee | Physical
 * Price: 4800BE/880RP
