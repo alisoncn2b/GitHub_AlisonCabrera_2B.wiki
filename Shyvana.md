@@ -23,6 +23,7 @@
 Super Galazy|1350|![SuperGalaxy](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana/Shyvana_SuperGalaxySkin.jpg)|25/05/2016|
 
 ### Legacy Vault
-|Championship|975RP|![Championsip](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana/Shyvana_ChampionshipSkin.jpg)|13/10/2014|
+|Skin Name|Price|Splash Art| Date|
 |-------|-------|--------|-----|
+|Championship|975RP|![Championsip](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana/Shyvana_ChampionshipSkin.jpg)|13/10/2014|
 
