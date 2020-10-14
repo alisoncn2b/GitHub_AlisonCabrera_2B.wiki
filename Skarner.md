@@ -11,3 +11,4 @@
 ### Skins
 
 >"Skar-skar-SKARNER!"
+[Play quote](https://vignette.wikia.nocookie.net/leagueoflegends/images/e/e8/Skarner.special.ogg/revision/latest?cb=20121119205536)
