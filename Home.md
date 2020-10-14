@@ -4,5 +4,5 @@ Here I will talk about the champions of league of legends that didn't recive any
 
 |Champion | Last skin | Date     | Days since|
 |---------|-----------|----------|-----------|
-|Skarner  |           |2015/04/26|1999       |
+|Skarner  | ![Skarner](GitHub_AlisonCabrera_2B/Wikisource/Skarner_GuardianoftheSandsSkin.jpg)          |2015/04/26|1999       |
 |Shyvana  |
