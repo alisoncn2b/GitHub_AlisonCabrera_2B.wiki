@@ -15,8 +15,11 @@
 ### Skins
 |Skin Name|Price|Splash Art| Date|
 |---------|-----|----------|-----|
+|Blood Moon| 975RP| ![Blood](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Kalista/Kalista_BloodMoonSkin.jpg)|20/11/2014|
 
 
 ### Legacy Vault
-|Championship|975RP|![Championsip](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Shyvana/Shyvana_ChampionshipSkin.jpg)|13/10/2014|
-|-------|-------|--------|-----|
+|Skin Name|Price|Splash Art| Date|
+|---------|-----|----------|-----|
+Championship|975RP|![Championship](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Kalista/Kalista_ChampionshipSkin.jpg)|27/09/2015|
+|SKT T1|975RP|![SKT](https://github.com/alisoncn2b/GitHub_AlisonCabrera_2B/blob/master/Wikisource/Kalista/Kalista_SKTT1Skin.jpg)|17/08/2016|
